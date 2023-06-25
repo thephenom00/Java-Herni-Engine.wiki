@@ -32,7 +32,8 @@ Hra bude postavena na systému externích souborů, kde každá úroveň bude po
 # **Uživatelský manuál**
 **Menu:**  
 V menu bude možnost kliknout na 3 tlačítka "**PLAY**" (začne hrát samotnou hru), "**LOAD**" (načíst), "**SAVE**" (uložit), "**QUIT**" (vypnout hru).
-[PJV_-_uživatelská_příručka.pdf](uploads/f9d707b971cc4a7fed3de407a06aed1b/PJV_-_uživatelská_příručka.pdf)
+[PJV - uživatelská příručka.pdf](https://github.com/thephenom00/Java-Herni-Engine/files/11860332/PJV.-.uzivatelska.prirucka.pdf)
+
 
 **Pohyb:**   
 Hra se bude moci ovládat pouze klávesami "A D Mezerník". Pomocí kláves "A D" se bude hráč moci pohybovat doprava a doleva. Pomocí klávesy Mezerník bude moci skákat.
