@@ -45,4 +45,3 @@ Různě po mapě budou také rozmístěny životy, které po sebrání zvýší 
 
 **Boj:**
 Ve hře bude možnost zabít nepřítele jediným způsobem jimž je skok na jeho hlavu. V případě že se příšera hráče dotkne, budou mu odečteny životy a v případě že hráč nemá životy žádné zemře.
-__
